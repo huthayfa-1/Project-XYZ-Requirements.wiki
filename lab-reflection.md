@@ -1,0 +1,2 @@
+**# Lab Reflection**
+Requirements Management with GitHubThis lab demonstrated how GitHub can manage the entire requirements lifecycle. I learned how to use GitHub Wiki for documentation, Issues for tracking, Projects for workflow management, and Labels for categorization.  Challenges included the initial setup and adapting GitHub from code management to requirements.  The lab highlighted GitHub's versatility in software development.
